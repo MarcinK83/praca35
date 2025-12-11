@@ -1,0 +1,39 @@
+#lista_kolo { list-style-type: circle; }
+#lista_kropka { list-style-type: disc; }
+#lista_kwadrat { list-style-type: square; }
+
+#lista_rzymskie_duze { list-style-type: upper-roman; }
+#lista_rzymskie_male { list-style-type: lower-roman; }
+#lista_litery_male { list-style-type: lower-alpha; }
+#lista_cyfry { list-style-type: decimal; }
+
+
+#lista_bez_punktora {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+#lista_kolorowana_ol {
+    background: salmon;
+    padding: 20px;
+}
+
+#lista_kolorowana_ol li {
+    background: mistyrose;
+    color: darkred;
+    padding: 10px;
+    margin-left: 20px;
+}
+
+#lista_kolorowana_ul {
+    background: powderblue;
+    padding: 20px;
+}
+
+#lista_kolorowana_ul li {
+    background: mistyrose;
+    color: darkblue;
+    margin: 5px;
+}
